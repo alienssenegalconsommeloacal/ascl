@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aliens Sénégalais — Consomme Local (ASCL) | Président Serigne Djilly Samb</title>
+    <meta name="description"
+        content="Site officiel de l'association Aliens Sénégalais — Consomme Local (ASCL), présidée par Serigne Djilly Samb. Promotion du Made in Senegal, souveraineté économique et valorisation des producteurs locaux.">
+
+    <!-- Google Fonts : Montserrat, Plus Jakarta Sans & Great Vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+</head>
+
+<body>
+
+    <!-- Ruban supérieur tricolore Sénégal -->
+    <div class="senegal-ribbon"></div>
+
+    <!-- Barre d'informations rapides (Desktop & Tablette) -->
+    <div class="top-bar py-2 d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center gap-4">
+                <span><i class="bi bi-geo-alt-fill text-warning me-1"></i> Mboro quartier Samba Laobé Ndiaye, en face de
+                    la Gare routière</span>
+                <a href="tel:+221776562600"><i class="bi bi-telephone-fill text-warning me-1"></i> 77 656 26 00</a>
+                <a href="mailto:alsncl20@gmail.com"><i class="bi bi-envelope-fill text-warning me-1"></i>
+                    alsncl20@gmail.com</a>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+                <span class="badge bg-warning text-dark fw-bold">ASCL • Consomme Local</span>
+                <a href="https://youtu.be/tP7sWuYACrk?si=jT2SsBu3fizvMaqq" target="_blank" rel="noopener"
+                    aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                <a href="www.tiktok.com/@serignedjilysamb" target="_blank" rel="noopener" aria-label="TikTok"><i
+                        class="bi bi-tiktok"></i></a>
+                <a href="https://www.instagram.com/serignedjilysamb?jplx=bnV2Mms2ZXByamZ0&utm_source=qr" target="_blank"
+                    rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.facebook.com/share/1FMMYF4CcS/?mibextid=wwXIfr" target="_blank" rel="noopener"
+                    aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Barre de Navigation Responsive Bootstrap -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <!-- Logo SVG personnalisé Aliens Sénégalais — Consomme Local -->
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#accueil">
+                <svg width="54" height="54" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    aria-label="Logo Aliens Sénégalais Consomme Local">
+                    <!-- Arcs extérieurs vert et rouge -->
+                    <path d="M22 25C6 45 8 82 36 102" stroke="#0B5D27" stroke-width="5" stroke-linecap="round" />
+                    <path d="M98 25C114 45 112 82 84 102" stroke="#E31B23" stroke-width="5" stroke-linecap="round" />
+                    <!-- Chapeau conique sénégalais -->
+                    <path d="M60 10L22 36H98L60 10Z" fill="#0B5D27" />
+                    <path d="M60 10L44 36H76L60 10Z" fill="#F5C518" />
+                    <path d="M60 10L76 36H98L60 10Z" fill="#E31B23" />
+                    <ellipse cx="60" cy="36" rx="42" ry="7" fill="#0B5D27" />
+                    <!-- Étoile verte sur le chapeau -->
+                    <polygon points="60,17 62,23 68,23 63,27 65,33 60,29 55,33 57,27 52,23 58,23" fill="#0B5D27" />
+                    <!-- Tête Alien verte -->
+                    <path d="M36 42C36 62 47 75 60 75C73 75 84 62 84 42H36Z" fill="#0B5D27" />
+                    <!-- Yeux blancs en amande -->
+                    <ellipse cx="48" cy="54" rx="8" ry="5" transform="rotate(22 48 54)" fill="#FFFFFF" />
+                    <ellipse cx="72" cy="54" rx="8" ry="5" transform="rotate(-22 72 54)" fill="#FFFFFF" />
+                    <!-- Feuilles & produits locaux (tomate, mangue, mil) -->
+                    <path d="M32 76C25 65 30 56 36 64" fill="#0B5D27" />
+                    <path d="M88 76C95 65 90 56 84 64" fill="#0B5D27" />
+                    <circle cx="46" cy="75" r="9" fill="#E31B23" />
+                    <ellipse cx="66" cy="76" rx="11" ry="8" transform="rotate(-15 66 76)" fill="#F5C518" />
+                    <path d="M77 69L85 55" stroke="#D97706" stroke-width="4" stroke-linecap="round" />
+                    <!-- Panier tressé -->
+                    <path d="M26 78C30 98 44 106 60 106C76 106 90 98 94 78H26Z" fill="#8B3A0E" />
+                    <path d="M34 86H86M39 94H81" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 4" />
+                    <!-- Étoile jaune inférieure -->
+                    <polygon points="60,108 62,113 67,113 63,116 64,120 60,117 56,120 57,116 53,113 58,113"
+                        fill="#F5C518" />
+                </svg>
+                <div class="d-flex flex-column">
+                    <span class="navbar-brand-title fw-bold text-uppercase"
+                        style="color: var(--sn-green); font-size: 0.98rem; letter-spacing: 0.5px;">Aliens
+                        Sénégalais</span>
+                    <span class="logo-script">Consomme Local</span>
+                </div>
+            </a>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link active" href="#accueil">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#president">Le Président</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#missions">Nos Missions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galerie">Galerie Photos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reseaux">Réseaux Sociaux</a></li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a class="btn btn-sn-green btn-sm px-4 py-2" href="#contact">Nous Contacter</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECTION 1 : HÉRO (Grille 2 colonnes responsive sur PC) -->
+    <header id="accueil" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <!-- Colonne Gauche : Présentation & Liens Sociaux -->
+                <div class="col-lg-7">
+                    <div class="hero-badge mb-3">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <span>Alliance Sénégalaise pour le Consommer Local (ASCL)</span>
+                    </div>
+                    <h1 class="hero-title mb-3">
+                        Cultivons et Consommons <span>100% Sénégalais</span> pour notre Souveraineté
+                    </h1>
+                    <p class="lead text-muted mb-4" style="line-height: 1.75;">
+                        Sous l'impulsion de son Président <strong>Serigne Djilly Samb</strong>, l'association
+                        <strong>Aliens Sénégalais — Consomme Local</strong> fédère les agriculteurs, les entrepreneurs
+                        et les consommateurs autour de la valorisation des richesses de notre terroir.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <a href="#contact" class="btn btn-sn-green">
+                            <i class="bi bi-people-fill me-2"></i>Rejoindre l'Association
+                        </a>
+                        <a href="#galerie" class="btn btn-sn-yellow">
+                            <i class="bi bi-images me-2"></i>Voir nos Actions
+                        </a>
+                    </div>
+
+                    <!-- Liens rapides Réseaux Sociaux -->
+                    <div class="pt-3 border-top">
+                        <span class="small fw-bold text-uppercase text-muted d-block mb-2">Suivez-nous officiellement
+                            :</span>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="https://youtu.be/tP7sWuYACrk?si=jT2SsBu3fizvMaqq" target="_blank" rel="noopener"
+                                class="btn btn-outline-danger btn-sm rounded-pill px-3 fw-semibold">
+                                <i class="bi bi-youtube me-1"></i> YouTube
+                            </a>
+                            <a href="www.tiktok.com/@serignedjilysamb" target="_blank" rel="noopener"
+                                class="btn btn-outline-dark btn-sm rounded-pill px-3 fw-semibold">
+                                <i class="bi bi-tiktok me-1"></i> TikTok
+                            </a>
+                            <a href="https://www.instagram.com/serignedjilysamb?bqrl=bnV2Mms2ZXByamZ0&utm_source=qr"
+                                target="_blank" rel="noopener"
+                                class="btn btn-outline-danger btn-sm rounded-pill px-3 fw-semibold">
+                                <i class="bi bi-instagram me-1"></i> Instagram
+                            </a>
+                            <a href="https://www.facebook.com/share/1FMMYF4CcS/?mibextid=wwXIfr" target="_blank"
+                                rel="noopener" class="btn btn-outline-primary btn-sm rounded-pill px-3 fw-semibold">
+                                <i class="bi bi-facebook me-1"></i> Facebook
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne Droite : Portrait du Président Serigne Djilly Samb en Grand Boubou Blanc -->
+                <div class="col-lg-5">
+                    <div class="hero-president-card">
+                        <div class="hero-president-inner">
+                            <img src="./mage1.png"
+                                onerror="this.onerror=null; this.src='https://placehold.co/600x760/0B5D27/FFFFFF?text=Pr%C3%A9sident+Serigne+Djilly+Samb+(Grand+Boubou+Blanc)';"
+                                alt="Serigne Djilly Samb habillé en grand boubou blanc">
+                            <div class="p-3 bg-white border-top border-3"
+                                style="border-color: var(--sn-green) !important;">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h6 class="fw-bold mb-0 text-dark">Serigne Djilly SAMB</h6>
+                                        <small class="text-success fw-semibold">Président ASCL • Guide religieux –
+                                            Agriculteur</small>
+                                    </div>
+                                    <span class="badge bg-success rounded-pill px-3 py-2">Mboro</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 2 : LE PRÉSIDENT SERIGNE DJILLY SAMB (Grille 2 colonnes responsive sur PC) -->
+    <section id="president" class="py-5 bg-white">
+        <div class="container py-lg-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 order-2 order-lg-1">
+                    <div class="p-4 rounded-4 border"
+                        style="background-color: var(--sn-offwhite); border-color: rgba(11, 93, 39, 0.15) !important;">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold"
+                                style="width: 54px; height: 54px; background-color: var(--sn-green); font-size: 1.3rem;">
+                                <i class="bi bi-award-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-0">Titres & Responsabilités</h5>
+                                <small class="text-muted">Engagement citoyen et agricole</small>
+                            </div>
+                        </div>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-3">
+                            <li class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                                <span><strong>Président</strong> de l'Alliance Sénégalaise pour le Consommer Local (ASCL
+                                    / Aliens Sénégalais — Consomme Local).</span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                                <span><strong>Guide religieux – Agriculteur</strong> œuvrant pour l'autosuffisance
+                                    alimentaire et la valorisation des terres agricoles.</span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                                <span><strong>Président</strong> de la Section Communale de l'UNCS (Union Nationale des
+                                    Consommateurs du Sénégal) de Mboro.</span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                                <span><strong>Panéliste Officiel</strong> au CICES lors du Mois du Consommer Local
+                                    (MINCOM & ADEPME).</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-7 order-1 order-lg-2">
+                    <span class="section-tag">Vision & Leadership</span>
+                    <h2 class="section-heading">Serigne Djilly Samb : L'ambassadeur du Consommer Local</h2>
+                    <div class="tricolor-divider"></div>
+                    <p class="text-muted mb-3" style="line-height: 1.75;">
+                        Toujours vêtu de son élégant <strong>grand boubou blanc</strong>, symbole d'authenticité
+                        culturelle, de sagesse et d'attachement aux valeurs du Sénégal, <strong>Serigne Djilly
+                            Samb</strong> porte haut le flambeau de la production nationale.
+                    </p>
+                    <p class="text-muted mb-4" style="line-height: 1.75;">
+                        Lors des grandes rencontres institutionnelles au <strong>CICES</strong> organisées avec le
+                        Ministère du Commerce et de l'Industrie (MINCOM) et l'ADEPME, il rappelle avec conviction que le
+                        <em>Consommer Local</em> est le véritable moteur d'intégration régionale et de souveraineté
+                        économique face aux mutations du commerce mondial.
+                    </p>
+                    <blockquote class="p-3 px-4 rounded-3 border-start border-4"
+                        style="background-color: var(--sn-green-light); border-color: var(--sn-green) !important;">
+                        <p class="mb-1 fst-italic fw-semibold text-dark">
+                            « Soutenir nos agriculteurs, nos transformatrices et nos jeunes innovateurs sénégalais,
+                            c'est bâtir la prospérité durable de chaque famille du pays. »
+                        </p>
+                        <footer class="bg-transparent text-success fw-bold small mt-1">— Serigne Djilly Samb, Président
+                            ASCL</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 : NOS MISSIONS (Grille 4 colonnes responsive sur PC) -->
+    <section id="missions" class="py-5" style="background-color: var(--sn-offwhite);">
+        <div class="container py-lg-4">
+            <div class="text-center mb-5">
+                <span class="section-tag">Nos Engagements</span>
+                <h2 class="section-heading">Les 4 Piliers de l'Association</h2>
+                <div class="tricolor-divider mx-auto"></div>
+                <p class="text-muted mx-auto" style="max-width: 680px;">
+                    Aliens Sénégalais — Consomme Local agit sur le terrain pour connecter producteurs, entreprises
+                    locales et consommateurs.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="mission-card">
+                        <div class="mission-icon"
+                            style="background-color: rgba(11, 93, 39, 0.12); color: var(--sn-green);">
+                            <i class="bi bi-flower1"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Valorisation Agricole</h5>
+                        <p class="text-muted small mb-0" style="line-height: 1.65;">
+                            Appui direct aux producteurs et maraîchers de Mboro et des régions du Sénégal pour
+                            promouvoir les récoltes locales.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="mission-card">
+                        <div class="mission-icon" style="background-color: rgba(245, 197, 24, 0.22); color: #b88c00;">
+                            <i class="bi bi-award"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Soutien aux PME & Lauréats</h5>
+                        <p class="text-muted small mb-0" style="line-height: 1.65;">
+                            Accompagnement des jeunes entrepreneures et lauréats (ADEPME, Impact PME Innovation, Lingeer
+                            Tech) dans la promotion du Made in Senegal.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="mission-card">
+                        <div class="mission-icon"
+                            style="background-color: rgba(227, 27, 35, 0.12); color: var(--sn-red);">
+                            <i class="bi bi-megaphone-fill"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Sensibilisation Nationale</h5>
+                        <p class="text-muted small mb-0" style="line-height: 1.65;">
+                            Forums au CICES, panels institutionnels et campagnes digitales pour encourager chaque foyer
+                            à consommer local.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="mission-card">
+                        <div class="mission-icon"
+                            style="background-color: rgba(11, 93, 39, 0.12); color: var(--sn-green);">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Défense des Consommateurs</h5>
+                        <p class="text-muted small mb-0" style="line-height: 1.65;">
+                            En synergie avec l'UNCS de Mboro, promotion d'une alimentation saine, accessible et
+                            respectueuse des normes de qualité.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 : GALERIE PHOTOS UNIQUEMENT (Chaque photo occupe son propre bloc vertical complet en 1 colonne unique, sans clic) -->
+    <section id="galerie" class="py-5 bg-white">
+        <div class="container py-lg-4">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3">
+                <div>
+                    <span class="section-tag">Sur le Terrain</span>
+                    <h2 class="section-heading mb-0">Galerie & Événements Officiels</h2>
+                    <div class="tricolor-divider mb-0"></div>
+                </div>
+
+                <!-- Boutons de filtre par catégorie -->
+                <div class="d-flex flex-wrap gap-2" id="galleryFilters">
+                    <button class="btn filter-btn active" data-filter="all">Toutes</button>
+                    <button class="btn filter-btn" data-filter="cices">Conférences CICES</button>
+                    <button class="btn filter-btn" data-filter="adepme">Cérémonies ADEPME</button>
+                    <button class="btn filter-btn" data-filter="ascl">Rencontres ASCL</button>
+                </div>
+            </div>
+
+            <!-- UNIQUEMENT LES PHOTOS : Chaque photo occupe son propre bloc complet vertical (col-12 empilé verticalement), jamais côte à côte -->
+            <div class="row g-5" id="galleryGrid">
+                <!-- Photo 1 : Bloc vertical complet -->
+                <div class="col-12 gallery-item" data-category="cices">
+                    <div class="gallery-photo-block">
+                        <img src="./image2.png"
+                            onerror="this.onerror=null; this.src='https://placehold.co/900x1150/0B5D27/FFFFFF?text=1.+Serigne+Djilly+Samb+en+Grand+Boubou+Blanc+%E2%80%94+Panel+CICES';"
+                            alt="Serigne Djilly Samb en grand boubou blanc au CICES">
+                        <div class="gallery-photo-caption">
+                            <span class="badge bg-success-subtle text-success mb-2 px-3 py-2 rounded-pill">Conférences
+                                CICES</span>
+                            <h4 class="fw-bold mb-1">Serigne Djilly Samb en grand boubou blanc au CICES</h4>
+                            <p class="text-muted mb-0">Intervention officielle lors du Mois du Consommer Local aux côtés
+                                du Ministère du Commerce et de l'Industrie (MINCOM) et de l'ADEPME.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 2 : Bloc vertical complet -->
+                <div class="col-12 gallery-item" data-category="ascl">
+                    <div class="gallery-photo-block">
+                        <img src="./image4.png"
+                            onerror="this.onerror=null; this.src='https://placehold.co/1000x750/136F32/FFFFFF?text=2.+%C3%89changes+Officiels+avec+les+Membres+de+l%27ASCL';"
+                            alt="Échanges officiels lors du forum du Consommer Local avec les membres de l'ASCL">
+                        <div class="gallery-photo-caption">
+                            <span class="badge bg-warning-subtle text-dark mb-2 px-3 py-2 rounded-pill">Rencontres
+                                ASCL</span>
+                            <h4 class="fw-bold mb-1">Échanges officiels lors du forum du Consommer Local</h4>
+                            <p class="text-muted mb-0">Moment de concertation et de fraternité entre le Président
+                                Serigne Djilly Samb, les organisateurs et les membres de l'ASCL.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 3 : Bloc vertical complet -->
+                <div class="col-12 gallery-item" data-category="ascl">
+                    <div class="gallery-photo-block">
+                        <img src="./logo.png"
+                            onerror="this.onerror=null; this.src='https://placehold.co/1000x950/0B5D27/F5C518?text=3.+Poign%C3%A9e+de+Main+Fraternelle+%E2%80%94+Serigne+Djilly+Samb+%26+Organisateurs';"
+                            alt="Poignée de main fraternelle entre Serigne Djilly Samb et les organisateurs">
+                        <div class="gallery-photo-caption">
+                            <span class="badge bg-warning-subtle text-dark mb-2 px-3 py-2 rounded-pill">organisations
+                            </span>
+                            <h4 class="fw-bold mb-1">Poignée de main fraternelle ASCL
+                            </h4>
+                            <p class="text-muted mb-0">Aliens Senegal onsomme Local
+                                sénégalais sur l'ensemble du territoire national.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 4 : Bloc vertical complet -->
+                <div class="col-12 gallery-item" data-category="adepme">
+                    <div class="gallery-photo-block">
+                        <img src="./image5.png"
+                            onerror="this.onerror=null; this.src='https://placehold.co/1000x750/07411B/FFFFFF?text=4.+C%C3%A9r%C3%A9monie+ADEPME+%E2%80%94+Laur%C3%A9ats+2026+Impact+PME+Innovation+%26+Lingeer+Tech';"
+                            alt="Cérémonie de remise de distinctions ADEPME Lauréats 2026">
+                        <div class="gallery-photo-caption">
+                            <span class="badge bg-danger-subtle text-danger mb-2 px-3 py-2 rounded-pill">Cérémonies
+                                ADEPME</span>
+                            <h4 class="fw-bold mb-1">Cérémonie de remise de distinctions ADEPME — Lauréats 2026</h4>
+                            <p class="text-muted mb-0">Célébration des lauréates Impact PME Innovation et Lingeer Tech
+                                en présence du Président Serigne Djilly Samb et des partenaires institutionnels.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 5 : Bloc vertical complet -->
+                <div class="col-12 gallery-item" data-category="adepme">
+                    <div class="gallery-photo-block">
+                        <img src="./image3.png"
+                            onerror="this.onerror=null; this.src='https://placehold.co/1000x750/16221B/FFFFFF?text=5.+Serigne+Djilly+Samb+aux+c%C3%B4t%C3%A9s+des+Laur%C3%A9ates+ADEPME+2026';"
+                            alt="Serigne Djilly Samb aux côtés des lauréates ADEPME 2026 et des autorités">
+                        <div class="gallery-photo-caption">
+                            <span class="badge bg-danger-subtle text-danger mb-2 px-3 py-2 rounded-pill">Cérémonies
+                                ADEPME</span>
+                            <h4 class="fw-bold mb-1">Serigne Djilly Samb aux côtés des lauréates ADEPME 2026 et des
+                                autorités</h4>
+                            <p class="text-muted mb-0">Encouragement officiel à l'entrepreneuriat féminin et à
+                                l'innovation locale au service du développement économique du Sénégal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5 : RÉSEAUX SOCIAUX (Grille 4 colonnes responsive sur PC) -->
+    <section id="reseaux" class="py-5" style="background-color: var(--sn-offwhite);">
+        <div class="container py-lg-4">
+            <div class="text-center mb-5">
+                <span class="section-tag">Restez Connectés</span>
+                <h2 class="section-heading">Suivez nos Actions sur les Réseaux Sociaux</h2>
+                <div class="tricolor-divider mx-auto"></div>
+                <p class="text-muted mx-auto" style="max-width: 660px;">
+                    Retrouvez les interventions de Serigne Djilly Samb, nos reportages agricoles et nos campagnes
+                    Consomme Local sur YouTube, TikTok, Instagram et Facebook.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- YouTube -->
+                <div class="col-sm-6 col-lg-3">
+                    <a href="https://youtu.be/tP7sWuYACrk?si=jT2SsBu3fizvMaqq" target="_blank" rel="noopener"
+                        class="social-card social-youtube">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <i class="bi bi-youtube fs-1"></i>
+                                <i class="bi bi-arrow-up-right-circle fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold mb-1">YouTube</h5>
+                            <p class="small opacity-90 mb-3">Conférences intégrales au CICES, interviews et reportages
+                                sur le terrain.</p>
+                        </div>
+                        <span
+                            class="badge bg-white text-danger fw-bold align-self-start px-3 py-2 rounded-pill">S'abonner
+                            à la chaîne</span>
+                    </a>
+                </div>
+
+                <!-- TikTok -->
+                <div class="col-sm-6 col-lg-3">
+                    <a href="www.tiktok.com/@serignedjilysamb" target="_blank" rel="noopener"
+                        class="social-card social-tiktok">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <i class="bi bi-tiktok fs-1"></i>
+                                <i class="bi bi-arrow-up-right-circle fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold mb-1">TikTok</h5>
+                            <p class="small opacity-90 mb-3">Capsules vidéo courtes, messages du Président et
+                                sensibilisation jeunesse.</p>
+                        </div>
+                        <span class="badge bg-white text-dark fw-bold align-self-start px-3 py-2 rounded-pill">Suivre
+                            sur TikTok</span>
+                    </a>
+                </div>
+
+                <!-- Instagram -->
+                <div class="col-sm-6 col-lg-3">
+                    <a href="https://www.instagram.com/serignedjilysamb?bqrl=bnV2Mms2ZXByamZ0&utm_source=qr"
+                        target="_blank" rel="noopener" class="social-card social-instagram">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <i class="bi bi-instagram fs-1"></i>
+                                <i class="bi bi-arrow-up-right-circle fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold mb-1">Instagram</h5>
+                            <p class="small opacity-90 mb-3">Photos des événements officiels, foires et produits locaux
+                                sénégalais.</p>
+                        </div>
+                        <span class="badge bg-white text-dark fw-bold align-self-start px-3 py-2 rounded-pill">Voir le
+                            profil</span>
+                    </a>
+                </div>
+
+                <!-- Facebook -->
+                <div class="col-sm-6 col-lg-3">
+                    <a href="https://www.facebook.com/share/1FMMYF4CcS/?mibextid=wwXIfr" target="_blank" rel="noopener"
+                        class="social-card social-facebook">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <i class="bi bi-facebook fs-1"></i>
+                                <i class="bi bi-arrow-up-right-circle fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold mb-1">Facebook</h5>
+                            <p class="small opacity-90 mb-3">Actualités de l'association à Mboro, communiqués officiels
+                                et communauté ASCL.</p>
+                        </div>
+                        <span
+                            class="badge bg-white text-primary fw-bold align-self-start px-3 py-2 rounded-pill">Rejoindre
+                            la page</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6 : COORDONNÉES OFFICIELLES & FORMULAIRE (Grille 2 colonnes responsive sur PC) -->
+    <section id="contact" class="py-5 bg-white">
+        <div class="container py-lg-4">
+            <div class="row g-5 align-items-stretch">
+                <!-- Carte de Visite Officielle de Serigne Djilly Samb -->
+                <div class="col-lg-5">
+                    <div class="contact-card-official h-100 d-flex flex-column justify-content-between shadow-lg">
+                        <div>
+                            <span class="badge bg-warning text-dark fw-bold mb-3 px-3 py-2 rounded-pill">Coordonnées
+                                Officielles</span>
+                            <h3 class="fw-bold mb-1">Serigne Djilly SAMB</h3>
+                            <p class="text-warning fw-semibold mb-4">
+                                Président Alliance Sénégalaise pour le Consommer Local (ASCL)<br>
+                                <span class="text-white-50 small">Guide religieux – Agriculteur • Président Section
+                                    Communale UNCS de Mboro</span>
+                            </p>
+
+                            <div class="d-flex flex-column gap-4 position-relative" style="z-index: 2;">
+                                <!-- Adresse exacte -->
+                                <div class="d-flex align-items-start gap-3">
+                                    <div class="contact-item-icon">
+                                        <i class="bi bi-geo-alt-fill"></i>
+                                    </div>
+                                    <div>
+                                        <div class="small text-white-50 text-uppercase fw-bold">Adresse</div>
+                                        <div class="fw-semibold">Mboro quartier Samba Laobé Ndiaye<br>en face de la Gare
+                                            routière</div>
+                                    </div>
+                                </div>
+
+                                <!-- Téléphone & WhatsApp exact -->
+                                <div class="d-flex align-items-start gap-3">
+                                    <div class="contact-item-icon">
+                                        <i class="bi bi-telephone-fill"></i>
+                                    </div>
+                                    <div>
+                                        <div class="small text-white-50 text-uppercase fw-bold">Téléphone / WhatsApp
+                                        </div>
+                                        <a href="tel:+221776562600"
+                                            class="text-white text-decoration-none fw-bold fs-5">77 656 26 00</a>
+                                        <div class="mt-2">
+                                            <a href="https://wa.me/221776562600?text=Bonjour%20Pr%C3%A9sident%20Serigne%20Djilly%20Samb%2C%20je%20vous%20contacte%20depuis%20le%20site%20Aliens%20S%C3%A9n%C3%A9galais%20Consomme%20Local."
+                                                target="_blank" rel="noopener"
+                                                class="btn btn-sm btn-warning fw-bold rounded-pill px-3">
+                                                <i class="bi bi-whatsapp me-1"></i> Contacter sur WhatsApp
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Email exact -->
+                                <div class="d-flex align-items-start gap-3">
+                                    <div class="contact-item-icon">
+                                        <i class="bi bi-envelope-fill"></i>
+                                    </div>
+                                    <div>
+                                        <div class="small text-white-50 text-uppercase fw-bold">Email</div>
+                                        <a href="mailto:alsncl20@gmail.com"
+                                            class="text-white text-decoration-none fw-semibold fs-6">alsncl20@gmail.com</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Réseaux sociaux en bas de carte -->
+                        <div class="pt-4 mt-4 border-top border-white border-opacity-25 position-relative"
+                            style="z-index: 2;">
+                            <div class="small text-white-50 mb-2">Réseaux sociaux officiels :</div>
+                            <div class="d-flex gap-2">
+                                <a href="https://www.youtube.com" target="_blank" rel="noopener"
+                                    class="footer-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                                <a href="https://www.tiktok.com" target="_blank" rel="noopener"
+                                    class="footer-social-btn" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                                <a href="https://www.instagram.com" target="_blank" rel="noopener"
+                                    class="footer-social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                                <a href="https://www.facebook.com" target="_blank" rel="noopener"
+                                    class="footer-social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulaire de Contact / Adhésion -->
+                <div class="col-lg-7">
+                    <div class="p-4 p-md-5 rounded-4 border shadow-sm h-100"
+                        style="background-color: var(--sn-offwhite);">
+                        <span class="section-tag">Adhésion & Partenariat</span>
+                        <h3 class="fw-bold mb-2">Écrire à l'Association</h3>
+                        <p class="text-muted mb-4">
+                            Pour adhérer à l'association <strong>Aliens Sénégalais — Consomme Local</strong>, proposer
+                            un partenariat agricole ou inviter le Président <strong>Serigne Djilly Samb</strong>,
+                            utilisez le formulaire ci-dessous.
+                        </p>
+
+                        <!-- Notification sans alert() -->
+                        <div id="formAlert" class="alert alert-success d-none rounded-3" role="alert">
+                            <i class="bi bi-check-circle-fill me-2"></i>
+                            <span id="formAlertText">Votre message a bien été enregistré !</span>
+                        </div>
+
+                        <form id="contactForm" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="fullName" class="form-label fw-semibold">Nom & Prénom *</label>
+                                    <input type="text" class="form-control form-control-lg rounded-3" id="fullName"
+                                        placeholder="Ex: Fatou Ndiaye" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label fw-semibold">Téléphone / WhatsApp *</label>
+                                    <input type="tel" class="form-control form-control-lg rounded-3" id="phone"
+                                        placeholder="Ex: 77 000 00 00" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="city" class="form-label fw-semibold">Ville / Commune</label>
+                                    <input type="text" class="form-control form-control-lg rounded-3" id="city"
+                                        placeholder="Ex: Mboro, Dakar, Thiès...">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="subject" class="form-label fw-semibold">Objet *</label>
+                                    <select class="form-select form-select-lg rounded-3" id="subject" required>
+                                        <option value="Adhésion membre ASCL">Adhésion membre à l'association</option>
+                                        <option value="Partenariat agricole / Producteur">Partenariat producteur /
+                                            agricole</option>
+                                        <option value="Invitation événement / Conférence">Invitation à un événement /
+                                            conférence</option>
+                                        <option value="Autre demande">Autre renseignement</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label fw-semibold">Votre Message *</label>
+                                    <textarea class="form-control rounded-3" id="message" rows="4"
+                                        placeholder="Votre message à l'attention du Président Serigne Djilly Samb..."
+                                        required></textarea>
+                                </div>
+                                <div class="col-12 mt-4 d-flex flex-wrap gap-3">
+                                    <button type="submit" class="btn btn-sn-green px-4">
+                                        <i class="bi bi-send-fill me-2"></i>Envoyer le Message
+                                    </button>
+                                    <button type="button" id="sendWhatsappBtn"
+                                        class="btn btn-outline-success rounded-pill px-4 fw-bold">
+                                        <i class="bi bi-whatsapp me-2"></i>Envoyer via WhatsApp
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (Grille 3 colonnes responsive sur PC) -->
+    <footer class="pt-5 pb-4">
+        <div class="senegal-ribbon mb-5" style="margin-top: -3rem;"></div>
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+                <div class="col-lg-4">
+                    <h5 class="text-white fw-bold mb-2">Aliens Sénégalais — Consomme Local</h5>
+                    <p class="small text-white-50 mb-3">
+                        Alliance Sénégalaise pour le Consommer Local (ASCL). Ensemble, valorisons la production
+                        nationale, soutenons nos agriculteurs et bâtissons un Sénégal souverain.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener" class="footer-social-btn"
+                            aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener" class="footer-social-btn"
+                            aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener" class="footer-social-btn"
+                            aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener" class="footer-social-btn"
+                            aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <h6 class="text-warning fw-bold text-uppercase mb-3">Navigation</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="#accueil"><i class="bi bi-chevron-right me-1 text-warning"></i> Accueil</a></li>
+                        <li><a href="#president"><i class="bi bi-chevron-right me-1 text-warning"></i> Président Serigne
+                                Djilly Samb</a></li>
+                        <li><a href="#missions"><i class="bi bi-chevron-right me-1 text-warning"></i> Nos Missions</a>
+                        </li>
+                        <li><a href="#galerie"><i class="bi bi-chevron-right me-1 text-warning"></i> Galerie Photos</a>
+                        </li>
+                        <li><a href="#contact"><i class="bi bi-chevron-right me-1 text-warning"></i> Contact &
+                                Coordonnées</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <h6 class="text-warning fw-bold text-uppercase mb-3">Coordonnées</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small text-white-50">
+                        <li><i class="bi bi-person-badge-fill text-warning me-2"></i> Serigne Djilly SAMB (Président
+                            ASCL)</li>
+                        <li><i class="bi bi-geo-alt-fill text-warning me-2"></i> Mboro quartier Samba Laobé Ndiaye, en
+                            face de la Gare routière</li>
+                        <li><i class="bi bi-telephone-fill text-warning me-2"></i> <a href="tel:+221776562600">77 656 26
+                                00</a></li>
+                        <li><i class="bi bi-envelope-fill text-warning me-2"></i> <a
+                                href="mailto:alsncl20@gmail.com">alsncl20@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center small text-white-50 gap-2">
+                <div>&copy; <span id="currentYear"></span> Aliens Sénégalais — Consomme Local (ASCL). Tous droits
+                    réservés.</div>
+                <div>Présidence : <span class="text-white fw-semibold">Serigne Djilly Samb</span> • Mboro, Sénégal</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // 1. Année dynamique dans le footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // 2. Filtrage par catégorie dans la galerie (aucune interaction au clic sur les photos)
+        const filterButtons = document.querySelectorAll('#galleryFilters .filter-btn');
+        const galleryItems = document.querySelectorAll('#galleryGrid .gallery-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                const filterValue = button.getAttribute('data-filter');
+
+                galleryItems.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                        item.classList.remove('d-none');
+                    } else {
+                        item.classList.add('d-none');
+                    }
+                });
+            });
+        });
+
+        // 3. Gestion du formulaire de contact & envoi WhatsApp direct
+        const contactForm = document.getElementById('contactForm');
+        const formAlert = document.getElementById('formAlert');
+        const formAlertText = document.getElementById('formAlertText');
+
+        contactForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (!contactForm.checkValidity()) {
+                contactForm.classList.add('was-validated');
+                return;
+            }
+
+            const name = document.getElementById('fullName').value.trim();
+            const subject = document.getElementById('subject').value;
+
+            formAlert.classList.remove('d-none', 'alert-danger');
+            formAlert.classList.add('alert-success');
+            formAlertText.textContent = `Merci ${name} ! Votre message (« ${subject} ») est prêt pour le bureau du Président Serigne Djilly Samb (alsnel20@gmail.com).`;
+
+            contactForm.reset();
+            contactForm.classList.remove('was-validated');
+        });
+
+        document.getElementById('sendWhatsappBtn').addEventListener('click', function () {
+            const name = document.getElementById('fullName').value.trim() || 'Visiteur du site';
+            const city = document.getElementById('city').value.trim() || 'Sénégal';
+            const subject = document.getElementById('subject').value;
+            const msg = document.getElementById('message').value.trim() || 'Bonjour Président Serigne Djilly Samb, je souhaite entrer en contact avec l\'association Aliens Sénégalais — Consomme Local.';
+
+            const text = `Salam Aleykoum Président Serigne Djilly Samb,%0A*Nom :* ${encodeURIComponent(name)}%0A*Ville :* ${encodeURIComponent(city)}%0A*Objet :* ${encodeURIComponent(subject)}%0A*Message :* ${encodeURIComponent(msg)}`;
+            window.open(`https://wa.me/221776562600?text=${text}`, '_blank', 'noopener');
+        });
+
+        // 4. Fermeture automatique du menu mobile après clic
+        const navLinks = document.querySelectorAll('.navbar-collapse .nav-link');
+        const navbarCollapse = document.getElementById('mainNavbar');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (navbarCollapse.classList.contains('show')) {
+                    new bootstrap.Collapse(navbarCollapse).hide();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
